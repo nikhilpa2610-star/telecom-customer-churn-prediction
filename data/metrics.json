@@ -1,0 +1,48 @@
+{
+  "records": 7043,
+  "churn_rate_pct": 35.45364191395712,
+  "avg_tenure_months": 33.380945619764304,
+  "avg_monthly_charges": 62.55421553315348,
+  "models": {
+    "Logistic Regression": {
+      "roc_auc": 0.8295658277518436,
+      "accuracy": 0.7546848381601363,
+      "precision": 0.6825095057034221,
+      "recall": 0.5753205128205128,
+      "f1": 0.6243478260869565,
+      "confusion_matrix": [
+        [
+          970,
+          167
+        ],
+        [
+          265,
+          359
+        ]
+      ]
+    },
+    "Random Forest": {
+      "roc_auc": 0.8135190447195725,
+      "accuracy": 0.7535491198182851,
+      "precision": 0.701271186440678,
+      "recall": 0.530448717948718,
+      "f1": 0.6040145985401459,
+      "confusion_matrix": [
+        [
+          996,
+          141
+        ],
+        [
+          293,
+          331
+        ]
+      ]
+    }
+  },
+  "churn_by_contract_pct": {
+    "Month-to-month": 45.2,
+    "One year": 28.74,
+    "Two year": 17.3
+  },
+  "high_risk_customers_score_gt_0_7": 1062
+}
